@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>CleanDrop — Eko Faktlar</title>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Sahifa menyu">
+      <div class="brand">
+        <span class="drop" aria-hidden="true"></span>
+        <span>CleanDrop</span>
+      </div>
+
+      <nav class="nav" aria-label="Asosiy bo'limlar">
+        <a class="active" href="#">Asosiy</a>
+        <a href="#">Eko yangiliklar</a>
+        <a href="#" aria-current="page">Eko Faktlar</a>
+        <a href="#">Biz haqimizda</a>
+      </nav>
+
+      <div class="counter-card" aria-live="polite">
+        <div class="counter-big" id="dynamicCounter">100 × <span id="counterNumber">22</span></div>
+        <div class="counter-small">Bu raqamlarni o'zgartirish mumkin — masalan, eko aksiya statistika.</div>
+      </div>
+
+      <div class="small-note">Tabiat — bizdan meros emas, balki kelajak avlodga qarzimizdir.</div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+    
+
+      <!-- Map -->
+      <section class="map-card" aria-labelledby="mapTitle">
+        <div class="container">
+          <h2>Sizga yaqin bo‘lgan chiqindi tashlash joylari</h2>
+          
+          <!-- Slayder -->
+          <div class="slider">
+            <div class="slides">
+              <img src="https://thumbs.dreamstime.com/b/environment-earth-day-hands-trees-growing-seedlings-bokeh-green-background-female-hand-holding-tree-nature-field-118143566.jpg" alt="Chiqindi joyi 1">
+              <img src="49093c3a.png" alt="Chiqindi joyi 2">
+              <img src="18a7b896.png" alt="Chiqindi joyi 3">
+              <img src="49093c3a.png" alt="Chiqindi joyi 4">
+              <img src="18a7b896.png" alt="Chiqindi joyi 5">
+            </div>
+            <button class="prev">‹</button>
+            <button class="next">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Eko Faktlar -->
+      <section class="eco-section" aria-labelledby="ecoTitle">
+        <div class="eco-header">
+          <h3 id="ecoTitle" class="eco-title">Eko Faktlar</h3>
+          <div class="eco-controls">
+            <button class="eco-btn" id="ecoPrev" aria-label="Oldingi fakt">‹</button>
+            <button class="eco-btn" id="ecoNext" aria-label="Keyingi fakt">›</button>
+          </div>
+        </div>
+
+        <div class="eco-track" id="ecoTrack" tabindex="0" aria-label="Eko faktlar ro'yxati">
+          <!-- Kartalar JS orqali qo'shiladi -->
+          <noscript>JavaScript yoqilmagan — eko faktlarni ko‘rish uchun JS-ni yoqing.</noscript>
+        </div>
+      </section>
+
+      <!-- Contact / Footer -->
+      <section class="footer-contacts" aria-label="Bog'lanish ma'lumotlari">
+        <div class="contacts-row">
+          <div class="contact-item">✉️ example@example.com</div>
+          <div class="contact-item">🐦 @Mirzaboyev_Azizbek</div>
+          <div class="contact-item">📱 +998 94 154 98 10</div>
+          <div class="contact-item">🗺️ Chiqindi tashlash joyini belgilang — yordam bering</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+ <script src="./js/app.js"></script>
+</body>
+</html>
